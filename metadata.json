@@ -1,0 +1,6 @@
+{
+  "name": "Pinehearth Plow",
+  "description": "A cozy isometric RPG snow-plowing game with equipment upgrades, combo multipliers, villager quests, and procedural synth sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
