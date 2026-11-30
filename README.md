@@ -28,8 +28,9 @@ A cozy isometric RPG snow-plowing game built with React, TypeScript, HTML5 Canva
 - **Web**: React 19, TypeScript, Vite, Tailwind CSS v4, HTML5 Canvas2D, Web Audio API
 - **Android**: Kotlin, AndroidX AppCompat, `androidx.webkit` (`WebViewAssetLoader`), Gradle KTS
 
-### Android Notes
-- **Minimum Compatibility**: Supports Android 7.0 (`API 24`) and above.
+## Android Notes
+
+- **Minimum Compatibility**: Supports Android 7.0 (`API 24 if using Android Studio`) and above.
 - **Offline Ready**: All web assets are bundled inside `android/app/src/main/assets/www/` and served via `WebViewAssetLoader`, with quest and upgrade progress persisted locally on the device.
 
 ## Running Locally (Web)
